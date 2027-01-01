@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Patan Jareena — Computer Science and AI & ML student, developer and lifelong learner.">
+  <title>Patan Jareena | Portfolio</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a30;--panel2:#17223d;--text:#eef3ff;--muted:#aab6d0;--accent:#8b9cff;--cyan:#68d9e8;--line:#263452}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 80% 0%,#1a2850 0,transparent 34%),var(--bg);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#0b1020e8;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--cyan)}
+    .navlinks{display:flex;gap:22px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:white}
+    .hero{padding:100px 0 82px;display:grid;grid-template-columns:1.5fr .8fr;gap:55px;align-items:center}
+    .eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.08;margin:15px 0}
+    h1 span{background:linear-gradient(90deg,var(--accent),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:1.12rem;color:var(--muted);max-width:650px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:12px 19px;border-radius:12px;font-weight:700;border:1px solid var(--line);background:var(--panel2)}
+    .btn.primary{background:linear-gradient(110deg,#687cff,#4cbccf);color:#081020;border:0}.btn:hover{transform:translateY(-2px)}
+    .profile-card{background:linear-gradient(145deg,#1a2850,#121a30);border:1px solid var(--line);border-radius:26px;padding:30px;text-align:center;box-shadow:0 20px 60px #0005}
+    .avatar{width:145px;height:145px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;background:linear-gradient(135deg,#7b8cff,#54d6df);font-size:3.3rem;color:#10182d;font-weight:800;border:5px solid #ffffff20}
+    .profile-card h2{margin:8px 0 2px}.profile-card p{margin:0;color:var(--muted)}
+    section{padding:68px 0}.section-title{font-size:2rem;margin:0 0 10px}.section-intro{color:var(--muted);margin:0 0 28px}
+    .about,.skills,.contact{background:#ffffff05;border-top:1px solid #ffffff0a;border-bottom:1px solid #ffffff0a}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+    .card h3{margin:0 0 8px}.card p{color:var(--muted);margin:8px 0}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.tag{font-size:.8rem;padding:5px 10px;border-radius:30px;background:#263454;color:#dce6ff}
+    .project-number{color:var(--cyan);font-weight:800;font-size:.8rem;letter-spacing:1px}
+    .edu-item{border-left:2px solid var(--accent);padding:2px 0 18px 20px;margin-left:8px}.edu-item h3{margin:0}.edu-item p{margin:3px 0;color:var(--muted)}
+    .skill-group{margin-bottom:18px}.skill-group strong{display:block;margin-bottom:8px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    .contact a{color:var(--cyan);overflow-wrap:anywhere}
+    footer{text-align:center;color:var(--muted);padding:28px 0;font-size:.9rem}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:65px 0 50px;gap:32px}.profile-card{max-width:360px}.grid,.contact-grid{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.8rem}.navlinks a:nth-child(2){display:none}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">PJ<span>.</span></a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Computer Science • AI &amp; ML</div>
+      <h1>Hi, I'm <span>Patan Jareena.</span></h1>
+      <p class="lead">A Computer Science and Engineering student interested in building useful software and exploring Artificial Intelligence, Machine Learning and web development.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="avatar">PJ</div>
+      <h2>Patan Jareena</h2>
+      <p>B.Tech CSE (AI &amp; ML) Student</p>
+      <div class="tags" style="justify-content:center"><span class="tag">Problem Solving</span><span class="tag">Python</span><span class="tag">AI &amp; ML</span></div>
+    </aside>
+  </div>
+
+  <section class="about" id="about"><div class="wrap">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-intro">Curious learner. Practical builder. Always growing.</p>
+    <div class="card">
+      I am pursuing a Bachelor of Technology in Computer Science and Engineering (AI &amp; ML) at Gokaraju Rangaraju Institute of Engineering and Technology. I enjoy learning new technologies, solving problems and turning ideas into working applications. My recent work includes a document assistant that uses Retrieval-Augmented Generation to answer questions from PDF documents.
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <h2 class="section-title">Education</h2>
+    <p class="section-intro">My academic journey</p>
+    <div class="card">
+      <div class="edu-item"><h3>B.Tech — Computer Science &amp; Engineering (AI &amp; ML)</h3><p>Gokaraju Rangaraju Institute of Engineering and Technology (GRIET) · Aug 2025 – Jul 2028</p><p><strong>CGPA: 8.78</strong></p></div>
+      <div class="edu-item"><h3>Diploma — Computer Science Engineering</h3><p>Government Polytechnic for Women (GPW) · Aug 2022 – Apr 2025</p><p><strong>CGPA: 9.72</strong></p></div>
+      <div class="edu-item"><h3>Secondary School Certificate</h3><p>Zilla Parishad High School · 2021 – 2022</p><p><strong>CGPA: 8.8</strong></p></div>
+    </div>
+  </div></section>
+
+  <section class="skills" id="skills"><div class="wrap">
+    <h2 class="section-title">Skills</h2><p class="section-intro">Technologies and strengths I'm developing</p>
+    <div class="grid">
+      <div class="card skill-group"><strong>Programming</strong><div class="tags"><span class="tag">Java</span><span class="tag">C++</span><span class="tag">C</span><span class="tag">SQL</span><span class="tag">Python</span></div></div>
+      <div class="card skill-group"><strong>Web Development</strong><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Streamlit</span></div></div>
+      <div class="card skill-group"><strong>AI &amp; LLM Tools</strong><div class="tags"><span class="tag">RAG</span><span class="tag">Ollama</span><span class="tag">FAISS</span><span class="tag">Embeddings</span><span class="tag">Qwen</span></div></div>
+      <div class="card skill-group"><strong>Core Subjects &amp; Strengths</strong><div class="tags"><span class="tag">DBMS</span><span class="tag">Operating Systems</span><span class="tag">OOP</span><span class="tag">Data Structures</span><span class="tag">Teamwork</span><span class="tag">Communication</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <h2 class="section-title">Featured Projects</h2><p class="section-intro">A couple of projects from my learning journey</p>
+    <div class="grid">
+      <article class="card">
+        <div class="project-number">PROJECT 01 · AI / LLM</div>
+        <h3>AI-Powered Document Assistant Using RAG</h3>
+        <p>Built a locally running document question-answering system using Retrieval-Augmented Generation. It extracts PDF text, processes visual content with Qwen2.5-VL, creates embeddings with Nomic Embed Text, retrieves relevant content using FAISS, and uses Qwen2.5 3B through Ollama to generate answers with source-page references.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">Ollama</span><span class="tag">Qwen2.5</span><span class="tag">FAISS</span><span class="tag">PyPDF</span><span class="tag">PyMuPDF</span></div>
+      </article>
+      <article class="card">
+        <div class="project-number">PROJECT 02 · FRONTEND</div>
+        <h3>AI Document Assistant — Frontend Web Application</h3>
+        <p>Designed and developed a Streamlit interface for interacting with an AI document assistant. Includes PDF upload UI, chat-style question input, AI response display, conversation history, sidebar navigation and a clean, responsive layout.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+      </article>
+    </div>
+  </div></section>
+
+  <section class="contact" id="contact"><div class="wrap">
+    <h2 class="section-title">Let's Connect</h2><p class="section-intro">I'm happy to connect, learn and explore opportunities.</p>
+    <div class="card contact-grid">
+      <div><strong>Email</strong><br><a href="mailto:jareenabegum2007@gmail.com">jareenabegum2007@gmail.com</a></div>
+      <div><strong>Phone</strong><br><a href="tel:+918919568468">+91 8919568468</a></div>
+      <div><strong>LinkedIn</strong><br><a href="https://www.linkedin.com/in/patan-jareena-begum-52b01a319/" target="_blank" rel="noopener">linkedin.com/in/patan-jareena-begum-52b01a319</a></div>
+      <div><strong>CodeChef</strong><br><a href="https://www.codechef.com/users/jareena_2007" target="_blank" rel="noopener">codechef.com/users/jareena_2007</a></div>
+      <div><strong>InterviewBit</strong><br><a href="https://www.interviewbit.com/profile/jarru/" target="_blank" rel="noopener">interviewbit.com/profile/jarru</a></div>
+      <div><strong>LeetCode</strong><br><a href="https://leetcode.com/u/patan_jareena/" target="_blank" rel="noopener">leetcode.com/u/patan_jareena</a></div>
+    </div>
+  </div></section>
+</main>
+<footer>© 2027 Patan Jareena · Built with curiosity and code.</footer>
+</body>
+</html>
